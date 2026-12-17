@@ -117,6 +117,8 @@ npm run audit
 
 Open a [GitHub issue](https://github.com/TheStreamCode/github-copilot-cli-launcher/issues) for bugs and feature requests, or read [`SUPPORT.md`](SUPPORT.md) for reporting guidance and contact options. Maintenance can be supported through [GitHub Sponsors](https://github.com/sponsors/TheStreamCode).
 
+Looking for a single launcher for several coding agents? [Super CLI](https://github.com/TheStreamCode/super-cli) covers GitHub Copilot CLI and other agent CLIs from one VS Code sidebar. To add your own provider models to the Copilot CLI `/model` picker, see [Copilot BYOK Switcher](https://github.com/TheStreamCode/copilot-byok-switcher).
+
 ## Contributing
 
 See [`CONTRIBUTING.md`](CONTRIBUTING.md). Pull requests must pass the required CI checks.
