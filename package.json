@@ -120,8 +120,7 @@
     "typescript": "^7.1.2"
   },
   "allowScripts": {
-    "@vscode/vsce-sign@2.1.0": true,
-      "@vscode/vsce-sign@2.1.1": true
+    "@vscode/vsce-sign@2.1.0": true
   },
   "overrides": {
     "@vscode/vsce": {
