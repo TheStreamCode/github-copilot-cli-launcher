@@ -169,7 +169,10 @@ test('SUPPORT explains when to use issues and when to contact the maintainer dir
   assert.match(support, /^# Support$/m);
   assert.match(support, /GitHub Issues/);
   assert.match(support, /VS Code version/);
-  assert.match(support, /info@mikesoft\.it/);
+  assert.match(support, /michael@mikesoft\.it/);
+  assert.match(readText('SECURITY.md'), /michael@mikesoft\.it/);
+  assert.equal(readText('.github/CODEOWNERS').trim(), '* @TheStreamCode');
+  assert.doesNotMatch(readText('AGENTS.md'), /licence/i);
   assert.match(support, /https:\/\/mikesoft\.it/);
 });
 
@@ -218,6 +221,9 @@ test('changelog documents releases in Keep a Changelog format', () => {
   assert.match(changelog, /## \[0\.1\.0\]/s);
   assert.match(changelog, /Initial release/s);
   assert.match(changelog, /toolbar button/si);
+  assert.doesNotMatch(changelog, /^## \[\d+\.\d+\.\d+\]$/m, 'every version heading carries a date');
+  assert.match(changelog, /^\[0\.2\.8\]: https:\/\//m);
+  assert.doesNotMatch(changelog, /Reorganized the README|release hardening and documentation refresh/i);
 });
 
 test('ignore rules keep tests docs source maps and local tooling out of artifacts', () => {

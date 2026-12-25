@@ -19,4 +19,4 @@ Use [GitHub Discussions](https://github.com/TheStreamCode/github-copilot-cli-lau
 
 ## Contact
 
-For direct support enquiries, contact [info@mikesoft.it](mailto:info@mikesoft.it) or visit [https://mikesoft.it](https://mikesoft.it).
+For direct support enquiries, contact [michael@mikesoft.it](mailto:michael@mikesoft.it) or visit [https://mikesoft.it](https://mikesoft.it).

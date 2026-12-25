@@ -145,7 +145,7 @@ target registry after publication:
 2. `npm run check` passes end to end (compile, unit, metadata, integration, `vsce ls`).
 3. `npm run audit` reports no high-severity advisories.
 4. `npm run package` produces a VSIX whose file list contains only `out/*.js`, `media/icon.png`,
-   `package.json`, and the root documentation and licence files — no sources, tests, maps,
+   `package.json`, and the root documentation and license files — no sources, tests, maps,
    lockfile, or local tooling.
 5. Version references are synchronized and `CHANGELOG.md` has a dated entry with real changes only.
 6. `npm ci --strict-allow-scripts` emits no pending `allowScripts` warning; any newly requested

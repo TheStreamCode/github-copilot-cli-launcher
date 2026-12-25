@@ -51,7 +51,7 @@ Marketplace gallery API and confirm that both versions match the Git tag and pac
 
 ## 5. Final Verification
 
-Record these states separately in the handoff:
+Record these states separately in the release record:
 
 - committed and pushed Git commit
 - successful required CI checks

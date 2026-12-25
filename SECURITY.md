@@ -11,7 +11,7 @@
 
 Please do not report security vulnerabilities through public GitHub issues.
 
-Use the repository's [private vulnerability reporting form](https://github.com/TheStreamCode/github-copilot-cli-launcher/security/advisories/new), or email security concerns to info@mikesoft.it. Include a clear description, the affected version, reproduction details, and the potential impact. You can expect an acknowledgement within five business days.
+Use the repository's [private vulnerability reporting form](https://github.com/TheStreamCode/github-copilot-cli-launcher/security/advisories/new), or email security concerns to michael@mikesoft.it. Include a clear description, the affected version, reproduction details, and the potential impact. You can expect an acknowledgement within five business days.
 
 Please allow a reasonable remediation window before public disclosure. The maintainer will coordinate status updates and credit with the reporter.
 
